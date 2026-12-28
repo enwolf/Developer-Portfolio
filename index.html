@@ -1,19 +1,30 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset-"UTF-8">
-    <meta name="viewport" content"width=device-width, inital-scale="1.0">
-    <title> Robin Phillis | Devloper Portfolio</title>
-</head>
-<body>
-    <main>
-        <h1>Robin Phillis</h1>
-        <p>Developer Portfolio</p>
-    </main>
-
-    <footer>
-        <p>Robin Phillis &copy; 2026</p>
-    </footer>
-</body>
-
-</html>
+<!doctype html><html lang="en-CA"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Robin Phillis — Programmer &amp; Web Developer</title>
+<meta name="description" content="Java, Android and web development projects by Robin Phillis.">
+<link rel="stylesheet" href="styles.css">
+<header id="top"><div class="wrap">
+<nav><a href="#top" class="brand"><b class="mono">rp<span>.</span></b></a>
+<div class="actions"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Get in touch ↗</a></div></nav>
+<div class="hero"><img class="computer" alt="" src="assets/image-04.webp"><h1>Robin Phillis<span>.</span></h1><div class="row"><p>Programmer &amp; web developer</p>
+<div class="buttons"><a class="btn" href="#work">Explore my work <span class="arr">↓</span></a><a class="link" href="https://github.com/enwolf">GitHub ↗</a></div></div></div></div></header>
+<main class="wrap"><section id="work"><div class="row workhead"><h2>Selected work</h2><div class="filters" role="group" aria-label="Filter projects"><button value="all" aria-pressed="true">All</button><button value="web" aria-pressed="false">Web</button><button value="android" aria-pressed="false">Android</button></div></div>
+<div class="work"><article data-kind="web"><button type="button" class="preview nat" aria-label="Open Natours gallery" data-gallery="nat"><img src="assets/image-05.png" alt="">OUTDOORS<small>IS WHERE LIFE HAPPENS</small><span>DISCOVER OUR TOURS</span></button>
+ <div class="kicker">Front-end coursework</div><h3>Natours</h3>
+<p>I built this outdoor tour site as part of Jonas Schmedtmann’s Advanced CSS and Sass course. Try the rotating tour cards and the booking form’s floating labels on desktop.</p><div class="projectlinks"><button class="link" data-gallery="nat">View gallery (8)</button><a class="link" target="_blank" rel="noopener" href="https://github.com/enwolf/Advanced-CSS-Projects/tree/main/Natours">View on GitHub ↗</a><a class="link" target="_blank" rel="noopener" href="https://enwolf.github.io/Advanced-CSS-Projects/Natours/">Live demo ↗</a></div></article>
+<article data-kind="android"><button type="button" class="preview phones" aria-label="Open NASA Image of the Day gallery" data-gallery="phones"><span>NASA<small>Image of the Day</small></span></button>
+ <div class="kicker">Android · Java</div><h3>NASA Image of the Day</h3>
+<p>Pick a date and see what NASA published that day. I built an Android app that retrieves the image and its description, then lets you save favourites on your device.</p><div class="projectlinks"><button class="link" data-gallery="phones">View gallery (8)</button><a class="link" target="_blank" rel="noopener" href="https://github.com/enwolf/CST_2335_NASA_Image_Of_-Day_Final_Project">View on GitHub ↗</a></div></article>
+<article data-kind="web"><button type="button" class="preview meal" aria-label="Open PerfectMeal gallery" data-gallery="meal"><span>PerfectMeal</span></button>
+ <div class="kicker">Web · Java / JSP / MySQL</div><h3>PerfectMeal</h3>
+<p>Our three-person team built a meal planner that suggests recipes. I redesigned the navigation bar, moved shared elements into reusable JSP files and led the Java backend refactoring. I also worked on keeping users signed in as they moved between pages.</p><div class="projectlinks"><button class="link" data-gallery="meal">View gallery (7)</button><a class="link" target="_blank" rel="noopener" href="https://github.com/enwolf/PerfectMeal/tree/Capstone2">View on GitHub ↗</a></div></article>
+<article data-kind="android"><button type="button" class="preview recipe" aria-label="Open Recipe Search gallery" data-gallery="recipe"><img src="assets/image-06.webp" alt="Recipe Search welcome artwork"></button>
+ <div class="kicker">Android · Java / Room</div><h3>Recipe Search</h3>
+<p>I developed the recipe feature in a group Android project. It searches an external recipe service, displays ingredients and stores saved recipes in a local database using Room.</p><div class="projectlinks"><button class="link" data-gallery="recipe">View gallery (3)</button><a class="link" target="_blank" rel="noopener" href="https://github.com/enwolf/CST2335-Final-Project/tree/master/app/src/main/java/algonquin/cst2335/finalproject/RecipeSearch">View on GitHub ↗</a></div></article></div></section>
+<section id="about"><h2>About me</h2><div><p>I’m a programmer and web developer with a Computer Programming diploma from Algonquin College. I work with Java, Python and SQL, and build web interfaces with HTML, CSS, Sass and JavaScript.</p><p>I’m a visual learner. I like to see the whole thing working first, then take it apart to understand how the pieces fit together. That’s probably why my programming notes are full of diagrams.</p><p>Away from the keyboard, I’m usually trying out a new recipe or getting lost in a video game. My favourite games are the ones whose characters I’m still thinking about years after the credits roll.</p></div></section></main>
+<footer id="contact"><div class="wrap"><div class="kicker">Contact</div><h2>Have a project in mind?</h2><div class="buttons"><a class="link" id="email" href="mailto:me@robinphillis.ca">me@robinphillis.ca ↗</a><button id="copy">Copy email</button></div>
+<div class="row"><span>Robin Phillis</span><a href="https://github.com/enwolf">GitHub ↗</a><a href="#top">Back to top ↑</a></div></div></footer>
+<dialog aria-labelledby="galleryname"><div class="toolbar"><div id="galleryname"></div><button id="close" aria-label="Close gallery">×</button></div>
+<div class="stage"><button id="shot" aria-label="Show next image" title="Click to advance"><img id="mock" alt=""></button></div>
+<div class="toolbar"><button id="prev" aria-label="Previous image"><svg style="transform:rotate(180deg)" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M13 4l8 8-8 8"/></svg><span class="prevword">Previous</span></button><strong id="count" aria-live="polite"></strong><button id="next" aria-label="Next image">Next <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M13 4l8 8-8 8"/></svg></button></div></dialog>
+<script src="script.js"></script></html>
