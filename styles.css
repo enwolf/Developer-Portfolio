@@ -233,3 +233,45 @@ dialog .toolbar{padding:4px 10px}
 .stage{min-height:0;overflow-y:auto;background:#10111c}
 .stage #shot{width:100%}
 dialog.scroll #shot #mock{max-height:none;width:100%}
+
+/* Blue content area with white outer margins */
+html {
+    background: #ffffff;
+}
+
+body {
+    max-width: 1400px;
+    margin: 0 auto;
+    background: #152440;
+    color: #f8f8f5;
+}
+
+header {
+    background: #152440;
+    color: #f8f8f5;
+}
+
+article p,
+#about p {
+    color: #c5d9f0;
+}
+
+.mono span,
+h1 span,
+.kicker,
+.actions a:hover,
+.link:hover {
+    color: #91a4ff;
+}
+
+nav,
+.hero,
+#about,
+.filters button,
+.actions a:last-child {
+    border-color: #ffffff40;
+}
+
+dialog {
+    color: #141419;
+}
