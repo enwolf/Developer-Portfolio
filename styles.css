@@ -234,3 +234,62 @@ dialog .toolbar{padding:4px;gap:4px}
 .stage{min-height:0;overflow-y:auto;background:#10111c}
 .stage #shot{width:100%}
 dialog.scroll #shot #mock{max-height:none;width:100%}
+
+html {
+    background: #f8f8f5;
+}
+
+body {
+    width: 100%;
+    max-width: none;
+    background: #f8f8f5;
+    color: #141419;
+}
+
+header {
+    background: #152440;
+    color: #f8f8f5;
+}
+
+article p,
+#about p {
+    color: #45454e;
+}
+
+.kicker,
+.link:hover {
+    color: #3245f4;
+}
+
+header .mono span,
+header h1 span,
+header .kicker,
+header a:hover {
+    color: #91a4ff;
+}
+
+#about,
+.filters button {
+    border-color: #c6c6c6;
+}
+
+.filters button[aria-pressed=true] {
+    background: #141419;
+    color: white;
+    border-color: #141419;
+}
+
+footer {
+    background: #152440;
+    color: #f8f8f5;
+}
+
+@media (min-width: 761px) {
+    .hero h1 {
+        font-size: min(10.65vw, 146px);
+    }
+
+    .hero p {
+        font-size: min(3.05vw, 42px);
+    }
+}
