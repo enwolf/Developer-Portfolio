@@ -239,7 +239,7 @@ header,
     color:#f8f8f5;
 }
 
-main {
+body {
     background: linear-gradient(
         to right,
         #ffffff 0%,
@@ -248,5 +248,4 @@ main {
         #b0b0b0 80%,
         #ffffff 100%
     );
-    color: #141419;
 }
