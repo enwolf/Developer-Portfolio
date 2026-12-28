@@ -239,13 +239,7 @@ header,
     color:#f8f8f5;
 }
 
-body {
-    background: linear-gradient(
-        to right,
-        #ffffff 0%,
-        #b0b0b0 20%,
-        #909090 50%,
-        #b0b0b0 80%,
-        #ffffff 100%
-    );
+html, body, main {
+    background: #e2e6ed;
+}
 }
