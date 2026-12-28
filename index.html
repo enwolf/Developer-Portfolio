@@ -46,7 +46,7 @@ h3{font-size:clamp(29px,2.5vw,39px);margin:13px 0 17px;letter-spacing:-.035em}
 
 .preview{display:block;position:relative;width:100%;aspect-ratio:1.62;overflow:hidden;border-radius:6px;background:#dedfcb;margin-bottom:28px}
 .preview>img{width:87%;margin:7% auto 0;display:block;box-shadow:0 9px 25px #15223540;transition:transform .4s}
-.preview:hover>img{transform:translateY(-2%)}
+.preview:not(.recipe):hover>img{transform:translateY(-2%)}
 .nat{background:linear-gradient(130deg,#77d56fd9,#129687d9),url(assets/image-01.webp) center/cover;color:white;display:grid;place-content:center;text-align:center;letter-spacing:.6em;padding-left:.6em;font-size:clamp(17px,2.5vw,40px)}
 .nat img{position:absolute;left:6%;top:9%;width:10%;margin:0;box-shadow:none}
 .nat small{font-size:.34em;font-weight:700;letter-spacing:.42em}
@@ -280,6 +280,10 @@ html,body,main{background:#e5eaf2;color:#141419}
 <footer id="contact"><div class="wrap"><div class="kicker">Contact</div><h2>Have a project in mind?</h2><div class="buttons"><a class="link" id="email" href="mailto:me@robinphillis.ca">me@robinphillis.ca ↗</a><button id="copy">Copy email</button></div>
 <div class="row"><span>Robin Phillis</span><a href="https://github.com/enwolf">GitHub ↗</a><a href="#top">Back to top ↑</a></div></div></footer>
 <dialog aria-labelledby="galleryname"><div class="toolbar"><div id="galleryname"></div><button id="close" aria-label="Close gallery">×</button></div>
-<button id="shot" aria-label="Show next image" title="Click to advance"><img id="mock" alt=""></button>
+<div class="stage">
+    <button id="shot" aria-label="Show next image" title="Click to advance">
+        <img id="mock" alt="">
+    </button>
+</div>
 <div class="toolbar"><button id="prev" aria-label="Previous image"><svg style="transform:rotate(180deg)" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M13 4l8 8-8 8"/></svg><span class="prevword">Previous</span></button><strong id="count" aria-live="polite"></strong><button id="next" aria-label="Next image">Next <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M13 4l8 8-8 8"/></svg></button></div></dialog>
 <script src="script.js"></script></html>
