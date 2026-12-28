@@ -239,8 +239,14 @@ header,
     color:#f8f8f5;
 }
 
-/* Light project and about sections */
-main{
-    background:#f8f8f5;
-    color:#141419;
+main {
+    background: linear-gradient(
+        to right,
+        #ffffff 0%,
+        #b0b0b0 20%,
+        #909090 50%,
+        #b0b0b0 80%,
+        #ffffff 100%
+    );
+    color: #141419;
 }
