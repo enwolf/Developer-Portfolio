@@ -1,7 +1,7 @@
 
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;color:#f8f8f5;background:#152440;font:17px/1.6 Arial,sans-serif}
+html{scroll-behavior:smooth;background:#fff}
+body{width:80%;max-width:1400px;margin:0 auto;color:#f8f8f5;background:#152440;font:17px/1.6 Arial,sans-serif}
 h1,h2,h3,p{margin:0}
 h1,h2,h3,.brand{font:normal 1em/1.05 Georgia,serif;letter-spacing:-.05em}
 a{color:inherit;text-decoration:none}
@@ -70,6 +70,7 @@ body:has(dialog[open]){overflow:hidden}
 dialog img{display:block;width:100%}
 
 @media(max-width:760px){
+body{width:100%}
 .wrap{width:89%}
 nav{height:68px}
 .brand{font-size:22px;gap:6px}
@@ -161,11 +162,11 @@ section{padding:38px 0}
 .workhead{gap:22px}
 }
 
-.hero{display:grid;grid-template-columns:68% 32%;padding:clamp(32px,4vw,65px) 0;align-items:center}
+.hero{display:grid;grid-template-columns:68% 32%;padding:clamp(32px,4vw,65px) 0;align-items:center;container-type:inline-size}
 .computer{grid-area:1/2/3/3;width:94%;justify-self:end}
-.hero h1{font-size:min(10.65vw,146px);align-self:end;white-space:nowrap}
+.hero h1{font-size:min(12.35cqw,146px);align-self:end;white-space:nowrap}
 .hero .row{display:grid;gap:30px;align-self:start}
-.hero p{font-size:min(3.05vw,42px)}
+.hero p{font-size:min(3.55cqw,42px)}
 .projectlinks{display:flex;column-gap:22px;flex-wrap:wrap}
 .projectlinks .link{font-size:15px}
 
@@ -226,52 +227,10 @@ dialog .toolbar svg{width:21px}
 }
 
 @media(max-height:500px){
-dialog .toolbar{padding:4px 10px}
+dialog .toolbar{padding:4px;gap:4px}
 #shot #mock{max-height:calc(96dvh - 120px)}
 }
 
 .stage{min-height:0;overflow-y:auto;background:#10111c}
 .stage #shot{width:100%}
 dialog.scroll #shot #mock{max-height:none;width:100%}
-
-/* Blue content area with white outer margins */
-html {
-    background: #ffffff;
-}
-
-body {
-    max-width: 1400px;
-    margin: 0 auto;
-    background: #152440;
-    color: #f8f8f5;
-}
-
-header {
-    background: #152440;
-    color: #f8f8f5;
-}
-
-article p,
-#about p {
-    color: #c5d9f0;
-}
-
-.mono span,
-h1 span,
-.kicker,
-.actions a:hover,
-.link:hover {
-    color: #91a4ff;
-}
-
-nav,
-.hero,
-#about,
-.filters button,
-.actions a:last-child {
-    border-color: #ffffff40;
-}
-
-dialog {
-    color: #141419;
-}
